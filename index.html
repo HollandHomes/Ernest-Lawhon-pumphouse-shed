@@ -1,0 +1,506 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Project Proposal | Holland Family Home Services, Inc.</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <style>
+    body {
+      font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+      color: #1e293b;
+      background-color: #f8fafc;
+    }
+    @media print {
+      body {
+        background-color: #ffffff !important;
+      }
+      .no-print {
+        display: none !important;
+      }
+      .print-shadow-none {
+        box-shadow: none !important;
+        border: 1px solid #e2e8f0 !important;
+      }
+      .page-break-inside-avoid {
+        break-inside: avoid;
+      }
+    }
+    canvas#signature-pad {
+      touch-action: none;
+    }
+  </style>
+</head>
+<body class="antialiased selection:bg-emerald-100 selection:text-emerald-900">
+
+  <!-- Main Document Container -->
+  <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 py-6 sm:py-10">
+
+    <!-- Top Header / Brand Banner -->
+    <header class="bg-slate-900 text-white rounded-2xl p-6 sm:p-8 shadow-lg print-shadow-none mb-6">
+      <div class="flex flex-col md:flex-row md:items-center md:justify-between gap-6">
+        <div>
+          <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-emerald-500/20 border border-emerald-400/30 text-emerald-300 text-xs font-semibold tracking-wide uppercase mb-3">
+            <span class="w-2 h-2 rounded-full bg-emerald-400"></span>
+            Construction &amp; Mechanical Scope Proposal
+          </div>
+          <h1 class="text-2xl sm:text-3xl font-extrabold tracking-tight text-white">
+            Holland Family Home Services, Inc.
+          </h1>
+          <p class="text-slate-300 text-sm sm:text-base mt-1">
+            Custom Residential Construction &bull; Murphy &amp; Marble, NC
+          </p>
+        </div>
+
+        <div class="bg-slate-800/80 border border-slate-700 rounded-xl p-4 text-sm space-y-1.5 min-w-[230px]">
+          <div class="flex justify-between gap-4">
+            <span class="text-slate-400">Proposal #:</span>
+            <span class="font-semibold text-white">HFHS-2026-1211</span>
+          </div>
+          <div class="flex justify-between gap-4">
+            <span class="text-slate-400">Date Issued:</span>
+            <span class="font-semibold text-white">December 11, 2026</span>
+          </div>
+          <div class="flex justify-between gap-4">
+            <span class="text-slate-400">Est. Schedule:</span>
+            <span class="font-semibold text-emerald-400">9 Working Days</span>
+          </div>
+          <div class="flex justify-between gap-4">
+            <span class="text-slate-400">Valid Through:</span>
+            <span class="font-semibold text-white">30 Days</span>
+          </div>
+        </div>
+      </div>
+    </header>
+
+    <!-- Client & Project Overview Card -->
+    <section class="bg-white rounded-2xl p-6 sm:p-8 shadow-sm border border-slate-200/80 mb-6 print-shadow-none">
+      <div class="grid grid-cols-1 md:grid-cols-2 gap-6 pb-6 border-b border-slate-100">
+        <div>
+          <span class="text-xs font-bold uppercase tracking-wider text-emerald-700">Prepared For</span>
+          <h2 class="text-xl font-bold text-slate-900 mt-1">Ernest Lawhon</h2>
+          <p class="text-slate-600 text-sm mt-0.5">176 Apple Vly Lp</p>
+          <p class="text-slate-600 text-sm">Marble, NC 28905</p>
+        </div>
+        <div>
+          <span class="text-xs font-bold uppercase tracking-wider text-emerald-700">Project Title &amp; Summary</span>
+          <h2 class="text-xl font-bold text-slate-900 mt-1">Insulated Pump House &amp; Covered Porch Addition</h2>
+          <p class="text-slate-600 text-sm mt-1 leading-relaxed">
+            Turnkey construction of a weather-tight, freeze-protected <strong>6' &times; 10' enclosed utility &amp; water equipment house</strong> with an integrated <strong>3' &times; 10' covered front porch</strong> on your existing 9' &times; 10' concrete slab, tied seamlessly into the cabin's main roof ridge.
+          </p>
+        </div>
+      </div>
+
+      <!-- Key Specifications Strip -->
+      <div class="grid grid-cols-2 sm:grid-cols-4 gap-4 pt-6">
+        <div class="bg-slate-50 rounded-xl p-3.5 border border-slate-100">
+          <div class="text-xs text-slate-500 font-medium">Total Slab Footprint</div>
+          <div class="text-base sm:text-lg font-bold text-slate-900 mt-0.5">9' &times; 10' (90 sq ft)</div>
+        </div>
+        <div class="bg-slate-50 rounded-xl p-3.5 border border-slate-100">
+          <div class="text-xs text-slate-500 font-medium">Enclosed Pump Room</div>
+          <div class="text-base sm:text-lg font-bold text-slate-900 mt-0.5">6' &times; 10' Heated</div>
+        </div>
+        <div class="bg-slate-50 rounded-xl p-3.5 border border-slate-100">
+          <div class="text-xs text-slate-500 font-medium">Covered Front Porch</div>
+          <div class="text-base sm:text-lg font-bold text-slate-900 mt-0.5">3' &times; 10' (8' Header)</div>
+        </div>
+        <div class="bg-emerald-50/70 rounded-xl p-3.5 border border-emerald-100">
+          <div class="text-xs text-emerald-800 font-medium">Freeze Protection</div>
+          <div class="text-base sm:text-lg font-bold text-emerald-900 mt-0.5">35&deg;F Auto-Heat</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Detailed Scope of Work -->
+    <section class="bg-white rounded-2xl p-6 sm:p-8 shadow-sm border border-slate-200/80 mb-6 print-shadow-none">
+      <div class="mb-6">
+        <span class="text-xs font-bold uppercase tracking-wider text-emerald-700">Detailed Scope of Work</span>
+        <h3 class="text-xl sm:text-2xl font-bold text-slate-900 mt-1">What We Will Build &amp; Install</h3>
+        <p class="text-slate-600 text-sm mt-1">
+          Every phase is engineered to match your cabin's existing exterior appearance while keeping your water storage and booster pump protected through Western North Carolina winters.
+        </p>
+      </div>
+
+      <div class="space-y-5">
+        <!-- Scope Item 1 -->
+        <div class="p-5 rounded-xl bg-slate-50 border border-slate-200/70 page-break-inside-avoid">
+          <div class="flex items-start gap-3.5">
+            <div class="w-8 h-8 rounded-lg bg-emerald-700 text-white font-bold text-sm flex items-center justify-center shrink-0 mt-0.5">1</div>
+            <div>
+              <h4 class="font-bold text-slate-900 text-base sm:text-lg">Covered Porch &amp; Continuous Flyover Roof</h4>
+              <ul class="mt-2.5 space-y-2 text-sm text-slate-700 leading-relaxed list-disc pl-4">
+                <li><strong>3' &times; 10' Covered Porch Structure:</strong> Install heavy-duty post bases anchored to the front corners of the cleared 9' &times; 10' concrete slab (10' span) carrying 4&times;4 pressure-treated posts and a doubled 2&times;8 support beam set at an 8-foot clearance height.</li>
+                <li><strong>Mono-Slope Ridge-to-Post Flyover Roof:</strong> Tie continuous pressure-treated rafters directly into the cabin's existing roof ridge, running in a single clean slope over the existing eave, enclosed pump house, and front porch beam.</li>
+                <li><strong>Solid Roof Deck &amp; Matching Metal Roofing:</strong> Sheath the entire flyover roof with 7/16" structural roof decking and synthetic underlayment, finished with 29-gauge forest-green ribbed metal panels, matching ridge cap, rib-matched foam closures, butyl sealant tape, and weather-tight roof-to-roof flashing.</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+
+        <!-- Scope Item 2 -->
+        <div class="p-5 rounded-xl bg-slate-50 border border-slate-200/70 page-break-inside-avoid">
+          <div class="flex items-start gap-3.5">
+            <div class="w-8 h-8 rounded-lg bg-emerald-700 text-white font-bold text-sm flex items-center justify-center shrink-0 mt-0.5">2</div>
+            <div>
+              <h4 class="font-bold text-slate-900 text-base sm:text-lg">6' &times; 10' Enclosure Framing, Matching Siding &amp; Wide Double Doors</h4>
+              <ul class="mt-2.5 space-y-2 text-sm text-slate-700 leading-relaxed list-disc pl-4">
+                <li><strong>Full-Height Structural Framing:</strong> Frame the 6' &times; 10' enclosure on pressure-treated sill plates anchored to the concrete slab, extending walls up to meet the underside of the sloped flyover rafters with sloped side walls scribed cleanly to the existing cabin metal roof deck.</li>
+                <li><strong>Cabin-Matched Exterior Siding &amp; Trim:</strong> Clad the exterior walls in vertical T1-11 siding to match the main cabin, finished with forest-green corner, rake, and fascia trim plus sidewall flashing along the roof intersection.</li>
+                <li><strong>48" Insulated Double Access Doors:</strong> Custom-build and hang two 24" insulated double doors (creating a full 48" clear opening) on the far-left exterior wall for easy equipment servicing, complete with heavy-duty T-hinges, cane bolt, latch, and full perimeter weatherstripping.</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+
+        <!-- Scope Item 3 -->
+        <div class="p-5 rounded-xl bg-slate-50 border border-slate-200/70 page-break-inside-avoid">
+          <div class="flex items-start gap-3.5">
+            <div class="w-8 h-8 rounded-lg bg-emerald-700 text-white font-bold text-sm flex items-center justify-center shrink-0 mt-0.5">3</div>
+            <div>
+              <h4 class="font-bold text-slate-900 text-base sm:text-lg">Thermal Envelope &amp; Low-Volume Heated Interior</h4>
+              <ul class="mt-2.5 space-y-2 text-sm text-slate-700 leading-relaxed list-disc pl-4">
+                <li><strong>Energy-Saving Low Ceiling Design:</strong> Frame a flat interior ceiling at ~7'6"&ndash;8' height inside the 6' &times; 10' room to minimize heated air volume and reduce winter electric consumption.</li>
+                <li><strong>Complete Insulation Package:</strong> Install 2" extruded polystyrene (XPS) rigid foam board as a thermal break beneath the water storage tank zone, plus R-13 fiberglass insulation across all exterior walls, the flat ceiling, and inside the double doors.</li>
+                <li><strong>Durable Utility Interior Finish:</strong> Line all interior walls, ceiling, and door backs with 3/8" CDX plywood sheathing for impact resistance and easy mounting of pipes and electrical controls.</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+
+        <!-- Scope Item 4 -->
+        <div class="p-5 rounded-xl bg-slate-50 border border-slate-200/70 page-break-inside-avoid">
+          <div class="flex items-start gap-3.5">
+            <div class="w-8 h-8 rounded-lg bg-emerald-700 text-white font-bold text-sm flex items-center justify-center shrink-0 mt-0.5">4</div>
+            <div>
+              <h4 class="font-bold text-slate-900 text-base sm:text-lg">Interior Electrical Tie-In, Freeze-Protection Heat &amp; Water System Plumbing</h4>
+              <ul class="mt-2.5 space-y-2 text-sm text-slate-700 leading-relaxed list-disc pl-4">
+                <li><strong>Interior Electrical Distribution &amp; Lighting:</strong> Extend and wire from the two existing circuits already run to the area (pump circuit and receptacle circuit) into the new enclosure, installing interior GFCI/equipment receptacles, a wall switch, and a bright LED utility light fixture.</li>
+                <li><strong>Automatic 35&deg;F Freeze-Protection Heating:</strong> Install a wall-mounted 500W 120V convection panel heater controlled by an automatic freeze-protection thermostat that powers on at 35&deg;F and shuts off at 45&deg;F for worry-free winter protection.</li>
+                <li><strong>Water Storage, Overflow &amp; Winter Shutoff Plumbing:</strong> Reinstall your existing IBC water tank and booster pump inside the heated enclosure; plumb the 2" Schedule 40 PVC rainwater feed line, high-loop Wye overflow, exterior winter shutoff ball valve, and serviceable unions, followed by full pressure testing and commissioning.</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Optional Enhancements (Interactive Checkboxes) -->
+    <section class="bg-white rounded-2xl p-6 sm:p-8 shadow-sm border border-slate-200/80 mb-6 print-shadow-none page-break-inside-avoid">
+      <div class="mb-4">
+        <span class="text-xs font-bold uppercase tracking-wider text-emerald-700">Optional Upgrades</span>
+        <h3 class="text-xl font-bold text-slate-900 mt-1">Selectable Add-On Options</h3>
+        <p class="text-slate-600 text-sm mt-1">
+          Check any optional item below to automatically update your proposal total before signing.
+        </p>
+      </div>
+
+      <div class="space-y-3" id="addons-list">
+        <label class="flex items-start sm:items-center justify-between gap-4 p-4 rounded-xl border border-slate-200 hover:border-emerald-400 bg-slate-50/60 cursor-pointer transition">
+          <div class="flex items-start gap-3">
+            <input type="checkbox" class="addon-checkbox mt-1 sm:mt-0 w-5 h-5 rounded border-slate-300 text-emerald-600 focus:ring-emerald-500" data-price="450" data-name="Exterior Primer, Cabin-Matched Stain/Paint & Trim Finish" />
+            <div>
+              <div class="font-semibold text-slate-900 text-sm sm:text-base">Exterior Primer, Cabin-Matched Stain/Paint &amp; Trim Coating</div>
+              <div class="text-xs sm:text-sm text-slate-600 mt-0.5">Full exterior priming and two finish coats on all new T1-11 siding, double doors, and forest-green trim to match the main cabin.</div>
+            </div>
+          </div>
+          <div class="font-bold text-slate-900 text-sm sm:text-base shrink-0">+$450.00</div>
+        </label>
+
+        <label class="flex items-start sm:items-center justify-between gap-4 p-4 rounded-xl border border-slate-200 hover:border-emerald-400 bg-slate-50/60 cursor-pointer transition">
+          <div class="flex items-start gap-3">
+            <input type="checkbox" class="addon-checkbox mt-1 sm:mt-0 w-5 h-5 rounded border-slate-300 text-emerald-600 focus:ring-emerald-500" data-price="185" data-name="Exterior Motion-Activated Porch LED Security Light" />
+            <div>
+              <div class="font-semibold text-slate-900 text-sm sm:text-base">Exterior Motion-Activated Porch LED Light</div>
+              <div class="text-xs sm:text-sm text-slate-600 mt-0.5">Weatherproof LED light mounted under the 3' &times; 10' covered porch overhang with manual override switch.</div>
+            </div>
+          </div>
+          <div class="font-bold text-slate-900 text-sm sm:text-base shrink-0">+$185.00</div>
+        </label>
+      </div>
+    </section>
+
+    <!-- Investment & Payment Schedule -->
+    <section class="bg-white rounded-2xl p-6 sm:p-8 shadow-sm border border-slate-200/80 mb-6 print-shadow-none page-break-inside-avoid">
+      <div class="flex flex-col sm:flex-row sm:items-center sm:justify-between gap-4 pb-6 border-b border-slate-200">
+        <div>
+          <span class="text-xs font-bold uppercase tracking-wider text-emerald-700">Project Investment</span>
+          <h3 class="text-xl sm:text-2xl font-bold text-slate-900 mt-1">Turnkey Flat-Rate Pricing</h3>
+          <p class="text-slate-600 text-sm mt-1">Includes all framing lumber, roof decking, metal roofing, insulation, electrical, heating, plumbing materials, sales tax, and labor.</p>
+        </div>
+        <div class="bg-emerald-900 text-white rounded-2xl px-6 py-4 text-left sm:text-right shrink-0">
+          <div class="text-xs uppercase tracking-wider text-emerald-300 font-semibold">Total Proposal Amount</div>
+          <div id="total-price-display" class="text-3xl font-extrabold tracking-tight mt-0.5">$12,000.00</div>
+          <div id="addons-summary-note" class="text-xs text-emerald-200 mt-1">Base Scope Included</div>
+        </div>
+      </div>
+
+      <!-- Milestone Payment Schedule -->
+      <div class="pt-6">
+        <h4 class="text-sm font-bold uppercase tracking-wider text-slate-700 mb-3">Draw &amp; Milestone Payment Schedule</h4>
+        <div class="grid grid-cols-1 sm:grid-cols-3 gap-4">
+          <div class="p-4 rounded-xl bg-slate-50 border border-slate-200">
+            <div class="flex items-center justify-between text-xs font-bold text-emerald-700 uppercase">
+              <span>Draw 1 &bull; 40%</span>
+              <span>At Signing</span>
+            </div>
+            <div id="draw-1-amount" class="text-xl font-extrabold text-slate-900 mt-1">$4,800.00</div>
+            <p class="text-xs text-slate-600 mt-1">Reserves schedule dates and covers initial lumber, metal roofing, and material procurement.</p>
+          </div>
+
+          <div class="p-4 rounded-xl bg-slate-50 border border-slate-200">
+            <div class="flex items-center justify-between text-xs font-bold text-emerald-700 uppercase">
+              <span>Draw 2 &bull; 40%</span>
+              <span>Dried-In Milestone</span>
+            </div>
+            <div id="draw-2-amount" class="text-xl font-extrabold text-slate-900 mt-1">$4,800.00</div>
+            <p class="text-xs text-slate-600 mt-1">Due upon completion of framing, flyover roof installation, siding, and exterior doors.</p>
+          </div>
+
+          <div class="p-4 rounded-xl bg-slate-50 border border-slate-200">
+            <div class="flex items-center justify-between text-xs font-bold text-emerald-700 uppercase">
+              <span>Draw 3 &bull; 20%</span>
+              <span>Final Completion</span>
+            </div>
+            <div id="draw-3-amount" class="text-xl font-extrabold text-slate-900 mt-1">$2,400.00</div>
+            <p class="text-xs text-slate-600 mt-1">Due upon completion of insulation, electrical/heat, water system commissioning, and walkthrough.</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Exclusions & Clarifications -->
+      <div class="mt-6 pt-5 border-t border-slate-100 text-xs text-slate-600 space-y-1.5">
+        <p><strong class="text-slate-800">Project Notes &amp; Exclusions:</strong> Proposal assumes the 9' &times; 10' concrete slab and surrounding work area are cleared and prepped prior to arrival, and utilizes the existing IBC water tote, booster pump, and pressure tank in good working order. Unfinished exterior T1-11 siding and trim are included in the base scope unless the exterior painting option above is selected. Any concealed structural or electrical repairs discovered in the existing cabin wall/panel will be reviewed and approved via written change order prior to work.</p>
+      </div>
+    </section>
+
+    <!-- Digital Acceptance & Signature Block -->
+    <section class="bg-white rounded-2xl p-6 sm:p-8 shadow-sm border border-slate-200/80 mb-6 print-shadow-none page-break-inside-avoid">
+      <div class="mb-5">
+        <span class="text-xs font-bold uppercase tracking-wider text-emerald-700">Authorization &amp; Acceptance</span>
+        <h3 class="text-xl font-bold text-slate-900 mt-1">Client Approval &amp; Digital Signature</h3>
+        <p class="text-slate-600 text-sm mt-1">
+          By signing below, you authorize <strong>Holland Family Home Services, Inc.</strong> to proceed with the scope of work and payment schedule outlined in this proposal.
+        </p>
+      </div>
+
+      <div class="grid grid-cols-1 md:grid-cols-2 gap-6 mb-5">
+        <div>
+          <label for="client-printed-name" class="block text-xs font-bold uppercase tracking-wider text-slate-700 mb-1.5">Printed Name</label>
+          <input type="text" id="client-printed-name" value="Ernest Lawhon" class="w-full px-4 py-2.5 rounded-xl border border-slate-300 text-slate-900 font-medium focus:outline-none focus:ring-2 focus:ring-emerald-600 focus:border-transparent" />
+        </div>
+        <div>
+          <label for="acceptance-date" class="block text-xs font-bold uppercase tracking-wider text-slate-700 mb-1.5">Date Signed</label>
+          <input type="date" id="acceptance-date" class="w-full px-4 py-2.5 rounded-xl border border-slate-300 text-slate-900 font-medium focus:outline-none focus:ring-2 focus:ring-emerald-600 focus:border-transparent" />
+        </div>
+      </div>
+
+      <div>
+        <div class="flex items-center justify-between mb-1.5">
+          <label class="block text-xs font-bold uppercase tracking-wider text-slate-700">Signature (Sign with Mouse or Finger)</label>
+          <button type="button" id="clear-signature-btn" class="no-print text-xs font-semibold text-slate-500 hover:text-rose-600 transition px-2 py-1 rounded">
+            Clear Signature
+          </button>
+        </div>
+        <div class="rounded-xl border-2 border-dashed border-slate-300 bg-slate-50 overflow-hidden relative">
+          <canvas id="signature-pad" class="w-full h-36 block cursor-crosshair"></canvas>
+          <div id="signature-placeholder" class="pointer-events-none absolute inset-0 flex items-center justify-center text-slate-400 text-sm">
+            Sign here to accept proposal
+          </div>
+        </div>
+      </div>
+
+      <div id="status-banner" class="hidden mt-4 p-4 rounded-xl bg-emerald-50 border border-emerald-200 text-emerald-900 text-sm font-medium"></div>
+    </section>
+
+    <!-- Bottom Action Bar (No-Print) -->
+    <div class="no-print flex flex-col sm:flex-row items-stretch sm:items-center justify-between gap-3 bg-white p-4 rounded-2xl shadow-sm border border-slate-200">
+      <div class="text-xs text-slate-500 px-1">
+        Holland Family Home Services, Inc. &bull; Murphy / Marble, NC
+      </div>
+      <div class="flex flex-wrap items-center gap-3">
+        <button type="button" id="copy-summary-btn" class="flex-1 sm:flex-initial px-4 py-2.5 rounded-xl border border-slate-300 bg-white hover:bg-slate-50 text-slate-800 font-semibold text-sm transition">
+          Copy Summary
+        </button>
+        <button type="button" id="print-proposal-btn" class="flex-1 sm:flex-initial px-4 py-2.5 rounded-xl border border-slate-300 bg-white hover:bg-slate-50 text-slate-800 font-semibold text-sm transition">
+          Print / Save PDF
+        </button>
+        <button type="button" id="confirm-accept-btn" class="flex-1 sm:flex-initial px-5 py-2.5 rounded-xl bg-emerald-700 hover:bg-emerald-800 text-white font-bold text-sm shadow-sm transition">
+          Confirm &amp; Lock Acceptance
+        </button>
+      </div>
+    </div>
+
+  </div>
+
+  <script>
+    (function () {
+      const BASE_PRICE = 12000.00;
+      const checkboxes = document.querySelectorAll('.addon-checkbox');
+      const totalDisplay = document.getElementById('total-price-display');
+      const addonsNote = document.getElementById('addons-summary-note');
+      const draw1El = document.getElementById('draw-1-amount');
+      const draw2El = document.getElementById('draw-2-amount');
+      const draw3El = document.getElementById('draw-3-amount');
+      const dateInput = document.getElementById('acceptance-date');
+
+      // Set default date to today
+      const today = new Date().toISOString().split('T')[0];
+      dateInput.value = today;
+
+      function formatCurrency(val) {
+        return '$' + val.toLocaleString('en-US', { minimumFractionDigits: 2, maximumFractionDigits: 2 });
+      }
+
+      function recalculateTotals() {
+        let addonsTotal = 0;
+        let selectedCount = 0;
+        checkboxes.forEach(cb => {
+          if (cb.checked) {
+            addonsTotal += parseFloat(cb.dataset.price || '0');
+            selectedCount++;
+          }
+        });
+
+        const grandTotal = BASE_PRICE + addonsTotal;
+        totalDisplay.textContent = formatCurrency(grandTotal);
+        draw1El.textContent = formatCurrency(grandTotal * 0.40);
+        draw2El.textContent = formatCurrency(grandTotal * 0.40);
+        draw3El.textContent = formatCurrency(grandTotal * 0.20);
+
+        if (selectedCount === 0) {
+          addonsNote.textContent = 'Base Scope Included';
+        } else {
+          addonsNote.textContent = `Includes Base Scope + ${selectedCount} Optional Upgrade${selectedCount > 1 ? 's' : ''} (${formatCurrency(addonsTotal)})`;
+        }
+      }
+
+      checkboxes.forEach(cb => cb.addEventListener('change', recalculateTotals));
+      recalculateTotals();
+
+      // Signature Pad Setup
+      const canvas = document.getElementById('signature-pad');
+      const placeholder = document.getElementById('signature-placeholder');
+      const ctx = canvas.getContext('2d');
+      let isDrawing = false;
+      let hasSignature = false;
+
+      function resizeCanvas() {
+        const ratio = Math.max(window.devicePixelRatio || 1, 1);
+        const rect = canvas.getBoundingClientRect();
+        canvas.width = rect.width * ratio;
+        canvas.height = rect.height * ratio;
+        ctx.scale(ratio, ratio);
+        ctx.lineWidth = 2.25;
+        ctx.lineCap = 'round';
+        ctx.lineJoin = 'round';
+        ctx.strokeStyle = '#0f172a';
+      }
+
+      window.addEventListener('resize', resizeCanvas);
+      resizeCanvas();
+
+      function getCoords(e) {
+        const rect = canvas.getBoundingClientRect();
+        const clientX = e.touches ? e.touches[0].clientX : e.clientX;
+        const clientY = e.touches ? e.touches[0].clientY : e.clientY;
+        return {
+          x: clientX - rect.left,
+          y: clientY - rect.top
+        };
+      }
+
+      function startDraw(e) {
+        isDrawing = true;
+        hasSignature = true;
+        placeholder.classList.add('hidden');
+        const pos = getCoords(e);
+        ctx.beginPath();
+        ctx.moveTo(pos.x, pos.y);
+      }
+
+      function moveDraw(e) {
+        if (!isDrawing) return;
+        e.preventDefault();
+        const pos = getCoords(e);
+        ctx.lineTo(pos.x, pos.y);
+        ctx.stroke();
+      }
+
+      function endDraw() {
+        isDrawing = false;
+      }
+
+      canvas.addEventListener('mousedown', startDraw);
+      canvas.addEventListener('mousemove', moveDraw);
+      window.addEventListener('mouseup', endDraw);
+
+      canvas.addEventListener('touchstart', startDraw, { passive: false });
+      canvas.addEventListener('touchmove', moveDraw, { passive: false });
+      canvas.addEventListener('touchend', endDraw);
+
+      document.getElementById('clear-signature-btn').addEventListener('click', () => {
+        ctx.clearRect(0, 0, canvas.width, canvas.height);
+        hasSignature = false;
+        placeholder.classList.remove('hidden');
+        document.getElementById('status-banner').classList.add('hidden');
+      });
+
+      function showBanner(msg, isError) {
+        const banner = document.getElementById('status-banner');
+        banner.textContent = msg;
+        banner.classList.remove('hidden', 'bg-emerald-50', 'border-emerald-200', 'text-emerald-900', 'bg-amber-50', 'border-amber-200', 'text-amber-900');
+        if (isError) {
+          banner.classList.add('bg-amber-50', 'border-amber-200', 'text-amber-900');
+        } else {
+          banner.classList.add('bg-emerald-50', 'border-emerald-200', 'text-emerald-900');
+        }
+      }
+
+      document.getElementById('confirm-accept-btn').addEventListener('click', () => {
+        const name = document.getElementById('client-printed-name').value.trim();
+        const signedDate = dateInput.value;
+        if (!name) {
+          showBanner('Please enter your printed name before confirming acceptance.', true);
+          return;
+        }
+        if (!hasSignature) {
+          showBanner('Please sign inside the signature box above before confirming acceptance.', true);
+          return;
+        }
+        showBanner(`Proposal accepted by ${name} on ${signedDate} for ${totalDisplay.textContent}. Use "Print / Save PDF" to save a signed copy for your records.`, false);
+      });
+
+      document.getElementById('print-proposal-btn').addEventListener('click', () => {
+        window.print();
+      });
+
+      document.getElementById('copy-summary-btn').addEventListener('click', () => {
+        const name = document.getElementById('client-printed-name').value.trim() || 'Ernest Lawhon';
+        const selectedAddons = Array.from(checkboxes)
+          .filter(cb => cb.checked)
+          .map(cb => `- ${cb.dataset.name} (+$${parseFloat(cb.dataset.price).toFixed(2)})`);
+        const summaryText = [
+          'HOLLAND FAMILY HOME SERVICES, INC. — PROPOSAL SUMMARY',
+          `Client: ${name} | 176 Apple Vly Lp, Marble, NC 28905`,
+          'Project: 6x10 Insulated Pump House & 3x10 Covered Porch Addition',
+          `Total Amount: ${totalDisplay.textContent}`,
+          selectedAddons.length ? 'Selected Upgrades:\n' + selectedAddons.join('\n') : 'Options: Base Scope Only',
+          `Payment Schedule: 40% Signing (${draw1El.textContent}) / 40% Dried-In (${draw2El.textContent}) / 20% Completion (${draw3El.textContent})`
+        ].join('\n');
+
+        const tempArea = document.createElement('textarea');
+        tempArea.value = summaryText;
+        document.body.appendChild(tempArea);
+        tempArea.select();
+        document.execCommand('copy');
+        document.body.removeChild(tempArea);
+        showBanner('Proposal summary copied to your clipboard.', false);
+      });
+    })();
+  </script>
+</body>
+</html>
